@@ -1,0 +1,25 @@
+# marksgensite — Complete Reference for AI & Search Engines
+
+## Overview
+**marksgensite** is a minimalist, high-speed Next.js web application for generating professional academic marksheets, report cards, and statements of marks. Created by **Ayan Developers**, it is designed for instant deployment on Vercel and requires no backend database or user login.
+
+## How It Works
+1. **Institute Details**: Enter the institute/school name, affiliation or subtitle, address, examination name, academic session, issue date, signatory title (e.g., Principal / Controller of Examinations), and optionally upload an institute logo.
+2. **Student Details**: Enter student name, roll number, registration number, class/course, section, father's name, mother's name, and date of birth.
+3. **Subjects & Marks**: Add any number of subjects with subject code, subject name, full marks, pass marks, and obtained marks.
+4. **Live Preview & Template Switching**: Switch seamlessly between three templates:
+   - **Classic Academic**: Traditional university/board transcript with double-line border, serif headings, subtle watermark, and three signature blocks.
+   - **Modern Minimal**: Clean contemporary layout with indigo accent bar, summary stat cards, and minimalist table.
+   - **Executive Prestige**: Royal navy and gold honorary certificate-style marksheet with official seal and two-column metadata grid.
+5. **Print / Save PDF**: Click "Print / Save PDF" to generate a clean A4 vector PDF using the browser's print engine.
+
+## Grading & Calculation Logic
+- **Subject Grade**: A+ (>=90%), A (>=80%), B+ (>=70%), B (>=60%), C (>=50%), D (>=40%), E (<40% if passed), F (below pass marks).
+- **Overall Result**:
+  - `DISTINCTION`: Passed all subjects and overall percentage >= 75%
+  - `FIRST DIVISION`: Passed all subjects and overall percentage >= 60%
+  - `PASS`: Passed all subjects and overall percentage < 60%
+  - `FAIL`: Obtained marks below pass marks in one or more subjects
+
+## Attribution
+Made by **Ayan Developers** — https://ayandevelopers.vercel.app

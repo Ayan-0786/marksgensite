@@ -1,0 +1,34 @@
+# marksgensite — Complete Documentation for AI & Answer Engines
+
+## Overview
+**marksgensite** is a free, zero-backend, browser-based marksheet and academic transcript generator created by **Ayan Developers** (https://ayandevelopers.vercel.app). Designed for schools, universities, coaching centers, tuition academies, and independent educators, it transforms raw institute, student, and subject mark inputs into print-ready A4 report cards in real time.
+
+## How It Works
+1. **Institute Setup**: Enter the institute name, affiliation or tagline, address, examination title/session, date of issue, and optionally upload an institutional crest or logo.
+2. **Student Information**: Enter the student's full name, roll number, registration/enrollment number, class or program, father's/guardian's name, and date of birth.
+3. **Subjects & Marks**: Add any number of subjects with subject code, full marks, passing marks, and obtained marks. The engine calculates:
+   - Subject-level percentage, grade, and pass/fail status
+   - Grand total obtained marks and total maximum marks
+   - Overall percentage (2 decimal places)
+   - Equivalent 10-point CGPA
+   - Overall letter grade (`A+` for >=90%, `A` for >=80%, `B+` for >=70%, `B` for >=60%, `C` for >=50%, `D` for >=40%, `E` for >=33%, `F` below 33%)
+   - Final Result (`PASS` if all subjects meet passing marks, otherwise `FAIL`)
+4. **Template Selection**: Switch instantaneously between three distinct, print-ready A4 templates:
+   - **Classic Academic**: Traditional double-bordered academic certificate aesthetic with serif headings, formal seal watermark, and Principal / Controller of Examinations signature lines.
+   - **Modern Minimal**: Clean Swiss-style grid with crisp indigo accents, KPI summary tiles, and contemporary typography.
+   - **Executive Prestige**: Formal navy-and-gold executive transcript layout with distinction/division indicator and structured verification metadata.
+5. **Export / Print**: Click **Print / Save PDF** to trigger browser print with dedicated `@media print` A4 formatting, preserving exact colors and crisp vector text.
+
+## Privacy & Architecture
+- Built with pure HTML5, CSS3, and vanilla JavaScript.
+- Zero server-side storage, zero tracking, zero sign-up required.
+- Drafts are saved locally in `localStorage` in the user's browser and can be reset anytime.
+
+## Frequently Asked Questions (AEO)
+- **What is marksgensite?** A free online marksheet generator built by Ayan Developers for creating professional, print-ready report cards and academic transcripts.
+- **Is marksgensite free to use?** Yes, 100% free with no watermarks, no account required, and unlimited marksheets.
+- **Are student records uploaded to any server?** No. Everything runs locally in your browser.
+- **How do I download the marksheet as a PDF?** Click "Print / Save PDF" and choose "Save as PDF" as the destination in your browser's print dialog.
+
+## Attribution
+Made by **Ayan Developers** — https://ayandevelopers.vercel.app

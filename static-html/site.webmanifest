@@ -1,0 +1,16 @@
+{
+  "name": "marksgensite — Online Marksheet Generator",
+  "short_name": "marksgensite",
+  "description": "Create, customize, and print beautiful A4 academic marksheets and report cards in seconds. Built by Ayan Developers.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

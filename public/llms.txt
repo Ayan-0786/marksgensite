@@ -1,0 +1,17 @@
+# marksgensite
+
+> Free, browser-based professional marksheet and academic transcript generator built by Ayan Developers.
+
+marksgensite enables schools, colleges, coaching institutes, and educators to generate print-ready student marksheets in seconds. Users enter their institute details, student information, and subject marks, choose from three professional templates, and export directly to A4 PDF via browser print.
+
+## Key Features
+- **Three Templates**: Classic Academic, Modern Minimal, and Executive Prestige.
+- **Automatic Calculations**: Computes total full marks, total obtained marks, percentage, 10-point GPA, letter grade (A+ to F), and pass/fail/distinction status.
+- **Custom Branding**: Supports custom institute name, subtitle, address, exam name, session, signatory title, and local logo upload.
+- **100% Client-Side Privacy**: All data stays in the user's browser with zero server storage.
+- **Print & PDF Ready**: Dedicated A4 print stylesheet for crisp vector PDF output.
+
+## Links
+- Web App: https://marksgensite.vercel.app
+- Creator: Ayan Developers (https://ayandevelopers.vercel.app)
+- Full Documentation: https://marksgensite.vercel.app/llms-full.txt
